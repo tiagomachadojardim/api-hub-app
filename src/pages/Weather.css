@@ -1,0 +1,118 @@
+.weather-page {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.city-selector {
+  margin-bottom: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.city-selector label {
+  font-weight: 500;
+  color: #374151;
+}
+
+.dark .city-selector label {
+  color: #d1d5db;
+}
+
+.city-select {
+  padding: 0.625rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  background: white;
+  color: #111827;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.city-select:focus {
+  outline: none;
+  border-color: #6366f1;
+}
+
+.dark .city-select {
+  background: #374151;
+  border-color: #4b5563;
+  color: #f9fafb;
+}
+
+.weather-content {
+  margin-top: 2rem;
+}
+
+.weather-main {
+  text-align: center;
+  padding: 2rem 0;
+  border-bottom: 1px solid #e5e7eb;
+  margin-bottom: 1.5rem;
+}
+
+.dark .weather-main {
+  border-bottom-color: #374151;
+}
+
+.weather-temp {
+  font-size: 4rem;
+  font-weight: 700;
+  color: #6366f1;
+  margin-bottom: 0.5rem;
+}
+
+.dark .weather-temp {
+  color: #8b5cf6;
+}
+
+.weather-desc {
+  font-size: 1.5rem;
+  color: #4b5563;
+}
+
+.dark .weather-desc {
+  color: #9ca3af;
+}
+
+.weather-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+}
+
+.weather-detail-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1rem;
+  background: #f9fafb;
+  border-radius: 0.5rem;
+  text-align: center;
+}
+
+.dark .weather-detail-item {
+  background: #111827;
+}
+
+.detail-label {
+  font-size: 0.875rem;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.dark .detail-label {
+  color: #9ca3af;
+}
+
+.detail-value {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.dark .detail-value {
+  color: #f9fafb;
+}

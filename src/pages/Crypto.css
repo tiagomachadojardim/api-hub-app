@@ -1,0 +1,140 @@
+.crypto-page {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.page-description {
+  text-align: center;
+  color: #6b7280;
+  margin-bottom: 2rem;
+}
+
+.dark .page-description {
+  color: #9ca3af;
+}
+
+.crypto-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.crypto-card {
+  transition: transform 0.2s;
+}
+
+.crypto-card:hover {
+  transform: translateY(-4px);
+}
+
+.crypto-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.dark .crypto-header {
+  border-bottom-color: #374151;
+}
+
+.crypto-image {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+}
+
+.crypto-name {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #111827;
+  margin: 0 0 0.25rem 0;
+}
+
+.dark .crypto-name {
+  color: #f9fafb;
+}
+
+.crypto-symbol {
+  font-size: 0.875rem;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.dark .crypto-symbol {
+  color: #9ca3af;
+}
+
+.crypto-price {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #6366f1;
+  margin-bottom: 0.5rem;
+}
+
+.dark .crypto-price {
+  color: #8b5cf6;
+}
+
+.crypto-change {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.crypto-change.positive {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.dark .crypto-change.positive {
+  background: #064e3b;
+  color: #6ee7b7;
+}
+
+.crypto-change.negative {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.dark .crypto-change.negative {
+  background: #7f1d1d;
+  color: #fca5a5;
+}
+
+.crypto-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+.dark .detail-row {
+  color: #9ca3af;
+}
+
+.detail-row span:last-child {
+  font-weight: 600;
+  color: #111827;
+}
+
+.dark .detail-row span:last-child {
+  color: #f9fafb;
+}
+
+@media (max-width: 768px) {
+  .crypto-grid {
+    grid-template-columns: 1fr;
+  }
+}
